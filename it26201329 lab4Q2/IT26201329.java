@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class IT26201329{
+public class IT26201329lab4Q2{
 	
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
